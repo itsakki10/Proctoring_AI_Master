@@ -10,7 +10,7 @@ face spoofing - python face_spoofing.py
 
 to track head - python head_pose_estimation.py
 
-talking or not - python mouth_opening_detector.py
+talking or not - python mouth_opening_detector.py 
 
 check mobile /no of people - python person_and_phone.py
 
